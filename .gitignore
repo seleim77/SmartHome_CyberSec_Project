@@ -1,0 +1,18 @@
+# --- Obsidian ---
+.obsidian/workspace.json
+.obsidian/notes-stats.json
+
+# --- Python / Hardware ---
+__pycache__/
+*.py[cod]
+.venv/
+env/
+
+# --- Web Development ---
+node_modules/
+.env
+.DS_Store
+
+# --- System / General ---
+*.log
+*.tmp
